@@ -4,7 +4,7 @@ Distribution repository for **Hyperset Desktop** installers and auto-update feed
 
 Source code lives in the private Hyperset monorepo — this repo ships release assets only.
 
-Latest version: **v0.4.2**
+Latest version: **v0.4.3**
 
 ## Download
 
